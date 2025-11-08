@@ -1,0 +1,1 @@
+Bu proje, C# koleksiyonlarý ve OOP temellerini pekiþtirmek için geliþtirilmiþtir.

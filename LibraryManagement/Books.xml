@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Books>
+  <Book>
+    <Id>1</Id>
+    <Name>yusufun oyuncagı</Name>
+    <Author>Yusuf dogıyel</Author>
+    <Type>sex</Type>
+  </Book>
+  <Book>
+    <Id>2</Id>
+    <Name>Yarak</Name>
+    <Author>yürek</Author>
+    <Type>orman</Type>
+  </Book>
+  <Book>
+    <Id>3</Id>
+    <Name>Dürümbüs</Name>
+    <Author>reels</Author>
+    <Type>insta</Type>
+  </Book>
+</Books>

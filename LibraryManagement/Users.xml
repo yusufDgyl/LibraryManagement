@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Users xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <User>
+    <Id>1</Id>
+    <UserName>yusuf</UserName>
+    <Password>baba</Password>
+  </User>
+  <User>
+    <Id>2</Id>
+    <UserName>mami</UserName>
+    <Password>baba</Password>
+  </User>
+  <User>
+    <Id>3</Id>
+    <UserName>abbabab</UserName>
+    <Password>qweq</Password>
+  </User>
+</Users>
